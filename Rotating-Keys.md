@@ -1,6 +1,6 @@
 # Usage
 
-For a background, UDOIT must use sensitive API keys in order to access and modify data within your LMS. When setting up UDOIT for the first time, you may have generated an encode key that is used to encrypt these API keys. 
+For context, UDOIT must use sensitive API keys in order to access and modify data within your LMS. When setting up UDOIT for the first time, you may have generated an encode key that is used to encrypt these API keys. 
 
 However, if your encode key has been compromised, you may want to "rotate" your keys, meaning re-encrypting your keys with a new encode key. This can be done with the `rotate-keys.php` script under the `scripts` folder.
 
@@ -205,6 +205,6 @@ Failed to decrypt! The key in the database may not be encrypted, or the decrypti
 Finished modifying institution. Commit changes? (Y/n)
 ```
 
-(notice how the `An error occured when trying to decrypt the key! The decryption key you entered might be incorrect. Ensure it is a base64-encoded string (usually 44 characters long).` message is missing)
+(notice how the `An error occurred when trying to decrypt the key! The decryption key you entered might be incorrect. Ensure it is a base64-encoded string (usually 44 characters long).` message is missing)
 
 Then you may have entries in your database where the key was not encrypted to begin with. If other entries in the database can successfully decrypt (as in, you can see the `Sanity Check` message) then it should be fine to commit your changes anyways.
